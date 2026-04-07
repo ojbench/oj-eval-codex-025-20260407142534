@@ -8,6 +8,5 @@ add_executable(code
   vendor/ppca/lang.cpp
 )
 
-target_include_directories(code PRIVATE )
+target_include_directories(code PRIVATE .)
 target_compile_options(code PRIVATE -O2 -pipe -s)
-
